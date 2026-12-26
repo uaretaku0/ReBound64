@@ -73,7 +73,7 @@ By designing every data structure and shader pass around GPU cache lines, hardwa
 
 | Dynamic Neon Sunset (`Mode 1`, Live RT) | Full Real-Time Pipeline (`Mode 1`, 175 FPS @ 720p) |
 |---|---|
-| ![ReBound64 Sunset](assets/sunset_preview.png) | ![ReBound64 Real-Time RT](assets/sunset_2.png) |
+| ![ReBound64 Sunset](assets/sunset_preview.png) | ![ReBound64 Heat-Map](assets/mane.png) |
 
 Press keys **`1`–`9`** at any time to inspect the internal pipeline live:
 
