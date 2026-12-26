@@ -1,0 +1,19 @@
+[package]
+name = "rebound64"
+version = "0.1.0"
+edition = "2024"
+description = "Real-time software Path Tracing in Rust/wgpu — no hardware RT cores required"
+license = "MIT OR Apache-2.0"
+keywords = ["raytracing", "pathtracing", "wgpu", "svgf", "restir"]
+
+[dependencies]
+wgpu = "31.0.1"
+winit = "0.30.13"
+glam = "0.34.4"
+bytemuck = { version = "1.25.2", features = ["derive"] }
+pollster = "1.0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
